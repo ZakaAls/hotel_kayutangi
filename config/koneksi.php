@@ -7,6 +7,12 @@ $dbname = 'kelompok4_reservasihotel_kayutangi';
 $username = 'root';
 $password = ''; // Default Laragon & XAMPP biasanya kosong
 
+$host     = getenv('DB_HOST') ?: 'localhost';
+$port     = getenv('DB_PORT') ?: '3306';
+$dbname   = getenv('DB_NAME') ?: 'defaultdb';
+$username = getenv('DB_USER') ?: 'avnadmin';
+$password = getenv('DB_PASS') ?: '';
+
 
 try {
     $dsn = "mysql:host=$host;port=$port;dbname=$dbname;charset=utf8mb4";
